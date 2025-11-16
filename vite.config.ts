@@ -32,7 +32,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
-    base: '/https://github.com/L1N01/Teste-CEU/settings/pages', // Altere para '/nome-do-repositorio/' se não for um site de usuário/organização
+    base: '/Teste-CEU/', // Altere para '/nome-do-repositorio/' se não for um site de usuário/organização
     build,
     esbuild,
     define,
